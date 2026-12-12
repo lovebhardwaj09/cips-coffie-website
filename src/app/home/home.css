@@ -1,0 +1,10 @@
+.home-image img{
+    height: 100%;
+    width: 100%;
+}
+.home-image{
+    background-image: url(/homeback.jpg);
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+}

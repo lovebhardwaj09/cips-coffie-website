@@ -1,0 +1,14 @@
+
+.contact-img{
+    overflow: hidden;
+    
+}
+.contact-img img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+.cointainer{
+    background-color: rgb(242, 208, 166);
+}
+

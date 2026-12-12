@@ -1,0 +1,87 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+  <a class="navbar-brand d-flex align-items-center" (click)="gotohome()">
+    <img  src="icon.png" width="80" height="70" alt="Coffee Logo">
+    <span class="fw-bold">Sips Coffee Shop</span>
+  </a>
+  <div class=" navbar-collapse justify-content-end">
+    <ul class="navbar-nav">
+      <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotohome()">Home</a></li>
+      <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotoservices()">Service</a></li>
+      <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotoabout()">About </a></li>
+      <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotocontact()">Contact Us</a></li>
+    </ul>
+
+  </div>
+</nav>
+
+<div class="  cointainer justify-content-center p-5">
+  <div class="row">
+    <div class=" contact-img col-lg-6 col-md-12 ">
+      <img src="contact.jpg" alt="Coffee Logo">
+    </div>
+
+    <div class=" col-lg-6 col-md-10 p-4 d-flex justify-content-center align-items-center ">
+      <form class=" border   p-3 rounded-4 shadow " #contact (ngSubmit)="submit(contact)">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <mat-form-field appearance="fill" class="w-100 mb-3">
+          <mat-label>Name</mat-label>
+          <input [(ngModel)]="user.name" matInput placeholder="Enter your name" name="name">
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="w-100 mb-3">
+          <mat-label>Email</mat-label>
+          <input [(ngModel)]="user.email" matInput placeholder="Enter your email" type="email" name="email">
+        </mat-form-field>
+        <mat-form-field appearance="fill" class="w-100 mb-4">
+          <mat-label>Message</mat-label>
+          <textarea [(ngModel)]="user.message" matInput rows="4" placeholder="message." name="message"></textarea>
+        </mat-form-field>
+        <div class="text-center">
+          <button mat-raised-button color="primary" type="submit">Send Message</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white pt-3 pb-3">
+  <div class="container d-flex justify-content-between flex-wrap">
+    <div class="mb-3">
+      <h5>Quick Links</h5>
+      <ul class="list">
+        <li><a class="text-white text-decoration-none" (click)="gotohome()"><b>Home</b></a></li>
+        <li><a class="text-white text-decoration-none" (click)="gotoservices()"><b></b>Services</a></li>
+        <li><a class="text-white text-decoration-none" (click)="gotoabout()">About Us</a></li>
+        <li><a class="text-white text-decoration-none" (click)="gotocontact()">Contact</a></li>
+      </ul> 
+    </div>
+    <div>
+      <div>
+        <h4 class=" text-center ">Online Booking Time</h4>
+        <h5 class="text-center"> 10:00 AM To 5:00 PM</h5>
+        <h5 class="text-center "><button>Order Now</button> </h5>
+      </div>
+      <h4 class=" text-center p-2">Opening Time</h4>
+        <h6 class=" text-center">Monday To Saturday : 9:00 AM To 9:00 PM</h6>
+        <h6 class=" text-center">Sunday : 10:00 AM To 7:00 PM</h6>
+    </div>
+    <div class="mb-3">
+      <h5>Address</h5>
+      <p><strong>slip coffee Shop<br>
+          Near Shiv Chowk<br>
+          Shamli, India - 247776<br>
+          Phone: 9520281738</strong>
+      </p>
+    </div>
+  </div>
+  <div class="d-flex justify-content-center me-2 m-2 pt-3 ">
+    <img src="linkdin.webp" width="50" class="img-fluid rounded  pe-2" />
+    <img src="youtube.png" width="50" class="img-fluid rounded pe-2 " />
+    <img src="insta.png" width="50" class="img-fluid rounded  pe-2" />
+    <img src="facebook.png" width="50" class="img-fluid rounded pe-2     " />
+
+  </div>
+  <p class="text-center"> © 2025 sips coffee shop. All rights reserved.</p>
+
+</footer>

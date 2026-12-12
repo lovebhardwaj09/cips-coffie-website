@@ -1,0 +1,111 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+  <a class="navbar-brand d-flex align-items-center" (click)="gotohome()">
+    <img  src="icon.png" width="80" height="70" alt="Coffee Logo">
+    <span class="fw-bold">Sips Coffee Shop</span>
+  </a>
+  <div class="  navbar-collapse justify-content-end">
+    <ul class="navbar-nav">
+       <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotohome()" >Home</a></li>
+      <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotoservices()" >Service</a></li>
+      <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotoabout()" >About </a></li>
+      <li class="text-white nav-item"><a class="nav-link active fs-4" (click)="gotocontact()" >Contact Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class=" p-4 mb-3 ">
+  <h2 class="text-center mb-5 fw-bold">Our Services</h2>
+  <div class="row g-4 justify-content-center">
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="home.avif">
+        <div class="card-body text-center">
+          <h5 class="fw-bold">Home Delivery</h5>
+
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class=" delicious card h-100 shadow-sm border-0">
+        <img src="delicious.webp">
+        <div class="card-body text-center">
+          <h5 class=" fw-bold">Delicious Coffee</h5>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="Area.webp">
+        <div class="card-body text-center">
+          <h5 class=" fw-bold"> Lounge Area</h5>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="takeaway.webp">
+        <div class="card-body text-center">
+          <h5 class="fw-bold">Quick Takeaway</h5>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class=" delicious card h-100 shadow-sm border-0">
+        <img src="private.jpeg">
+        <div class="card-body text-center">
+          <h5 class="fw-bold"> Private Events</h5>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white pt-3 pb-3">
+  <div class=" d-flex justify-content-between flex-wrap">
+    <div class="mb-3 p-4">
+      <h5>Quick Links</h5>
+      <ul class="list">
+        <li><a class="text-white text-decoration-none" (click)="gotohome()">Home</a></li>
+        <li><a class="text-white text-decoration-none" (click)="gotoservices()">Services</a></li>
+        <li><a class="text-white text-decoration-none" (click)="gotoabout()">About Us</a></li>
+        <li><a class="text-white text-decoration-none" (click)="gotocontact()">Contact</a></li>
+      </ul>
+    </div>
+        <div>
+        <h4 class="text-center">Online Booking Time</h4>
+       <h5 class="text-center"> 10:00 AM  To 5:00 PM</h5>
+       <h5 class="text-center "><button>Order Now</button> </h5>
+       <div>
+        <h4 class=" text-center p-2">Opening Time</h4>
+        <h6 class=" text-center">Monday To Saturday : 9:00 AM To 9:00 PM</h6>
+        <h6 class=" text-center">Sunday : 10:00 AM To 7:00 PM</h6>
+
+      </div>
+    </div>
+    
+    <div class="mb-3 p-4">
+      <h5>Address</h5>
+      <p><strong>slip coffee Shop<br>
+          Near Shiv Chowk<br>
+          Shamli, India - 247776<br>
+          Phone: 9520281738</strong>
+      </p>
+    </div>
+  </div>
+  <div class="d-flex justify-content-center me-2 m-2 pt-3 ">
+    <img src="linkdin.webp" width="50" class="img-fluid rounded  pe-2" />
+    <img src="youtube.png"  width="50" class="img-fluid rounded pe-2 " />
+    <img src="insta.png" width="50" class="img-fluid rounded  pe-2" />
+    <img src="facebook.png" width="50" class="img-fluid rounded pe-2     " />
+  </div>
+  <p class="text-center"> © 2025 sips coffee shop. All rights reserved.</p>
+</footer>
